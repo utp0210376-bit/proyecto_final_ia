@@ -3,19 +3,17 @@
 En este proyecto desarrollamos una API con Python y FastAPI para trabajar con tres algoritmos que vimos en la materia de Fundamentos de Inteligencia Artificial. Cada algoritmo tiene su propio endpoint POST:
 
 | Endpoint | Algoritmo | Tipo |
-|---|---|---|
 | `POST /genetico` | Algoritmo Genético: reconstrucción de un mensaje oculto | Búsqueda / optimización |
 | `POST /arbol_decision` | Árbol de Decisión: clasificación de riesgo cardiaco | Aprendizaje supervisado |
 | `POST /cluster` | K-Means: segmentación de datos | Aprendizaje no supervisado |
 
-Todas las respuestas (incluidos los errores) se devuelven exclusivamente en formato **JSON**.
+Todas las respuestas (incluidos los errores) se devuelven exclusivamente en formato JSON.
 
 ## Integrantes
 
 | Nombre | Matrícula |
-|---|---|
 | Carlos Aguilar Flores | 0210376 |
-| Christian Alejandro Aguila Mastranzo | 0210048 |
+
 
 ## Arquitectura
 
